@@ -1,0 +1,62 @@
+/* =================== Панель ошибки =================== */
+.containerError {
+  position: fixed;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+
+  padding: 15px 25px;
+  width: fit-content;
+  max-width: 400px;
+
+  background-color: var(--error-bg);
+  color: var(--error);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--card-shadow);
+  font-size: var(--fs-sm);
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  z-index: 1000;
+}
+
+.containerError .icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.btnClose {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  margin-left: auto;
+  border-radius: 30%;
+  transition: background 0.2s;
+}
+
+.btnClose:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+/* =================== Адаптация под экраны <400px =================== */
+@media (max-width: 380px) {
+  .containerError {
+    padding: 10px 15px;
+    max-width: 90%;
+    font-size: 0.75rem;
+  }
+
+  .icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .btnClose {
+    padding: 4px;
+  }
+}

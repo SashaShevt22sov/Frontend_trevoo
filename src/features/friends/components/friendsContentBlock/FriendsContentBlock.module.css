@@ -1,0 +1,31 @@
+.friendsContentBlock {
+  height: 500px;
+  width: clamp(45px, 15vw, 100px);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+
+  padding: 10px 0 0 10px;
+}
+.emptyFriendsList {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 500px;
+  min-height: 200px;
+
+  width: 100%;
+}
+
+.emptyMessage {
+  color: var(--text-secondary);
+  font-size: clamp(12px, 8vw, 16px);
+  text-align: center;
+}

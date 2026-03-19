@@ -1,0 +1,33 @@
+.containerPrivateChat {
+  display: inline-flex;
+  position: relative;
+}
+
+.btnIcon {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 0.2s,
+    opacity 0.2s;
+}
+
+.btnIcon:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+.icon {
+  width: 28px;
+  height: 28px;
+  color: #4f46e5;
+  transition: color 0.2s;
+}
+
+.btnIcon:hover .icon {
+  color: #3730a3;
+}

@@ -1,0 +1,116 @@
+.containerRegisterPage {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+
+  color: var(--text-main);
+
+  overflow-x: auto;
+}
+
+/* Левая часть */
+.infoBlock {
+  flex: 1.2;
+}
+
+/* Правая часть */
+.registerBlock {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Карточка ===== */
+.registerCard {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px 32px;
+
+  background: var(--modal-bg);
+  border: 1px solid var(--modal-border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--card-shadow);
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.header {
+  margin-bottom: 20px;
+}
+.registerCard form {
+  display: flex;
+  flex-direction: column;
+}
+/* ===== Кнопка ===== */
+.registerCard button {
+  width: 100%;
+  padding: 16px;
+
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+
+  background: var(--accent-primary);
+  color: var(--text-on-accent);
+
+  border-radius: var(--radius-sm);
+  border: none;
+
+  letter-spacing: 0.3px;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.registerCard button:hover {
+  background: var(--accent-primary-hover);
+}
+
+.registerCard button:active {
+  transform: scale(0.98);
+}
+
+/* ===== Ссылочный блок ===== */
+.links {
+  padding: 16px;
+
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-block);
+
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--text-secondary);
+
+  letter-spacing: 0.3px;
+  text-align: center;
+  text-decoration: none;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.links:hover {
+  background-color: var(--bg-block-hover);
+  color: var(--text-accent);
+}
+
+@media (max-width: 900px) {
+  .containerRegisterPage {
+    flex-direction: column;
+  }
+
+  .infoBlock {
+    display: none;
+  }
+
+  .registerBlock {
+    min-height: 100vh;
+  }
+}

@@ -1,0 +1,134 @@
+.containerLoginPage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+
+  color: var(--text-main);
+}
+
+/* Левая часть */
+.infoBlock {
+  flex: 1.2;
+}
+
+/* Правая часть */
+.loginBlock {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Карточка логина */
+.loginCard {
+  width: 100%;
+  max-width: 400px;
+  padding: 32px 32px;
+
+  background: var(--modal-bg);
+  border: 1px solid var(--modal-border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--card-shadow);
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.header {
+  margin-bottom: 20px;
+}
+.loginCard form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Кнопка */
+.btnSubmit {
+  width: 100%;
+  padding: 16px;
+
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+
+  background: var(--accent-primary);
+  color: var(--text-on-accent);
+
+  border-radius: var(--radius-sm);
+  border: none;
+
+  letter-spacing: 0.3px;
+
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.05s ease;
+}
+.btnSubmit:hover {
+  background: var(--accent-primary-hover);
+}
+.btnSubmit:active {
+  transform: scale(0.98);
+}
+/* Ссылки */
+.links {
+  display: flex;
+  overflow: hidden;
+  gap: 10px;
+}
+
+.links a {
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  background-color: var(--bg-block);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+
+  padding: 15px 0;
+  flex: 1;
+
+  text-align: center;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.links a:hover {
+  background-color: var(--bg-block-hover);
+  color: var(--text-accent);
+}
+.btnForgot {
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  background-color: var(--bg-block);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+
+  padding: 13px 0;
+  flex: 1;
+
+  text-align: center;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+
+  border: none;
+}
+.btnForgot:hover {
+  background-color: var(--bg-block-hover);
+  color: var(--text-accent);
+  cursor: pointer;
+}

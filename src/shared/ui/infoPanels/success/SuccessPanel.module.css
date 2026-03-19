@@ -1,0 +1,94 @@
+.modal {
+  position: fixed;
+  top: 20px;
+  padding: 15px 25px;
+  width: fit-content;
+  max-width: 400px;
+
+  background-color: var(--success-bg);
+  color: var(--success);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--card-shadow);
+  font-size: var(--fs-sm);
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  opacity: 0;
+  z-index: 1000;
+}
+
+.position-top-center {
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+}
+
+.position-top-right {
+  right: 20px;
+  left: auto;
+  margin: 0;
+}
+
+.position-top-left {
+  left: 20px;
+  right: auto;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .position-top-right,
+  .position-top-left {
+    left: 10px;
+    right: 10px;
+    margin: 0 auto;
+    max-width: calc(100% - 20px);
+  }
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.message {
+  flex: 1;
+  word-break: break-word;
+}
+
+.btnClose {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  margin-left: auto;
+  border-radius: 30%;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.btnClose:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.progressBar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background-color: var(--success);
+  opacity: 0.5;
+  animation: progress linear forwards;
+}
+
+@keyframes progress {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}

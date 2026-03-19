@@ -1,0 +1,52 @@
+.card {
+  flex: 0 0 150px;
+  height: 100%;
+  border-radius: var(--radius-lg);
+  background: var(--bg-block);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  transition:
+    transform 0.4s ease,
+    background 0.2s ease;
+  transform-origin: center center;
+  cursor: pointer;
+}
+.cardCollapsed {
+  transform: scale(0.65);
+}
+.card:hover {
+  background-color: var(--bg-block-hover);
+}
+
+.avatarWrapper {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 8px;
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.onlineDot {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  width: 12px;
+  height: 12px;
+  background-color: #22c55e;
+  border-radius: 50%;
+  border: 2px solid var(--bg-block);
+}
+
+.username {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-main);
+}

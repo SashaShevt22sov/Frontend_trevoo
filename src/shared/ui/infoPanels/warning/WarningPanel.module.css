@@ -1,0 +1,58 @@
+/* =================== Панель предупреждения =================== */
+.containerWarning {
+  position: fixed;
+  top: 20px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+
+  width: fit-content;
+  max-width: 400px;
+
+  background-color: var(--warning-bg);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--card-shadow);
+  color: var(--warning);
+  padding: 15px 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  z-index: 1000;
+}
+
+.message {
+  font-size: var(--fs-sm);
+  letter-spacing: 0.5px;
+  word-wrap: break-word;
+  line-height: 1.4;
+  flex: 1;
+  text-align: left;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+/* =================== Адаптация под экраны <400px =================== */
+@media (max-width: 415px) {
+  .containerWarning {
+    padding: 10px 15px;
+    max-width: 90%;
+  }
+  .message {
+    font-size: 0.75rem;
+  }
+
+  .icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .btnClose {
+    padding: 4px;
+  }
+}

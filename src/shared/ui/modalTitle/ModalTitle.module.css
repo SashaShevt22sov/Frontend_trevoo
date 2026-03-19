@@ -1,0 +1,120 @@
+.containerModalTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+/*================================================================== Позиционирование заголовка */
+.position-left {
+  justify-content: flex-start;
+}
+
+.position-center {
+  justify-content: center;
+}
+
+.titleWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+.title {
+  color: var(--text-main);
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+
+  margin: 0;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+/*================================================================== Размер текста в title */
+.titleSm {
+  font-size: var(--fs-sm);
+}
+
+.titleMd {
+  font-size: var(--fs-md);
+}
+
+.titleLg {
+  font-size: var(--fs-lg);
+}
+
+.titleXl {
+  font-size: var(--fs-xl);
+}
+
+.title2Xl {
+  font-size: var(--fs-2xl);
+}
+/*================================================================== Толщина текста в title */
+.weightMedium {
+  font-weight: var(--fw-medium);
+}
+.weightSemibold {
+  font-weight: var(--fw-semibold);
+}
+/*=================================================================== Иконка */
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--success);
+}
+/*=================================================================== Расположение иконки */
+.iconLeft {
+  margin-right: 4px;
+}
+
+.iconRight {
+  margin-left: 4px;
+}
+.iconColorOrange {
+  color: var(--accent-primary);
+}
+.iconColorGreen {
+  color: var(--success);
+}
+.iconBlink {
+  animation: blink 1.8s infinite;
+}
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+/*================================================================== btnCLose */
+.btnClose {
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+  font-size: 28px;
+  line-height: 1;
+
+  padding: 0;
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: all 0.2s;
+  margin-left: 16px;
+}
+.btnClose:hover {
+  color: var(--text-main);
+  background-color: var(--bg-block-hover);
+}

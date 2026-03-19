@@ -1,0 +1,23 @@
+.containerFriendsListItem {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  gap: 12px;
+  transition: background 0.15s;
+}
+.containerFriendsListItem:hover {
+  background: rgba(80, 80, 140, 0.18);
+}
+.containerUserInfo {
+  display: flex;
+}
+.containerAvatar {
+  width: 42px;
+  height: 42px;
+  background: #47474d;
+  border-radius: 20%;
+  flex-shrink: 0;
+}
+.containerUsername {
+  position: relative;
+}

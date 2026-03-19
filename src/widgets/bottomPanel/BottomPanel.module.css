@@ -1,0 +1,27 @@
+.containerBottomPanel {
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  height: 70px;
+
+  width: clamp(280px, 90vw, 420px);
+  padding: 6px 10px 6px 6px;
+
+  border-radius: var(--radius-ms);
+  background-color: var(--bg-block);
+  box-shadow: var(--card-shadow);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  z-index: 100;
+}
+.containerActions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}

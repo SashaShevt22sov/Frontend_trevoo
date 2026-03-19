@@ -1,0 +1,22 @@
+.containerFindButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  border-radius: var(--radius-sm);
+  border-bottom-right-radius: var(--radius-ms);
+  border: var(--radius-sm);
+  color: var(--text-main);
+  background: var(--bg-block-hover);
+  box-shadow: var(--card-shadow);
+
+  padding: 5px;
+  cursor: pointer;
+}
+.containerFindButton:hover {
+  color: var(--text-accent);
+}
+.icon {
+  width: clamp(20px, 5vw, 27px);
+  height: auto;
+}

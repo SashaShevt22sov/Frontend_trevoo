@@ -1,0 +1,112 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background-color: var(--modal-bg);
+  border-radius: var(--radius-ms);
+  border: 1px solid var(--modal-border);
+  color: var(--text-main);
+  box-shadow: var(--card-shadow);
+
+  width: 100%;
+  max-width: 480px;
+
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--modal-border);
+}
+
+.form {
+  padding: 24px;
+}
+
+.field {
+  margin-bottom: 24px;
+}
+
+.field label {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--text-secondary);
+
+  display: block;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.field input {
+  background-color: var(--modal-block);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-main);
+  font-size: var(--fs-md);
+
+  width: 100%;
+  padding: 10px 12px;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.field input::placeholder {
+  color: #72767d;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--border-focus);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cancelBtn,
+.connectBtn {
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+
+  letter-spacing: 0.4px;
+
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.connectBtn {
+  background-color: var(--accent-primary);
+  border: none;
+  color: var(--text-on-accent);
+  transition: background 0.2s ease;
+}
+.connectBtn:hover {
+  background-color: var(--accent-primary-hover);
+}
+.cancelBtn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-main);
+}
+
+.cancelBtn:hover {
+  border-color: var(--text-main);
+  background: rgba(244, 242, 238, 0.08);
+}

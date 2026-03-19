@@ -1,0 +1,44 @@
+.friendsColumn {
+  width: 240px;
+  flex-shrink: 0;
+  background-image: url("/public/iconsSVG/friends.svg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 400px;
+  border-right: 1px solid var(--modal-border);
+  display: flex;
+  flex-direction: column;
+  scrollbar-gutter: stable;
+}
+
+.columnTitle {
+  padding: 31.5px 20px;
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: 0.5;
+  border-bottom: 1px solid var(--modal-border);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.friendsList {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+
+.emptyText {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  font-size: 0.95rem;
+
+  height: 100%;
+}

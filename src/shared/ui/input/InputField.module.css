@@ -1,0 +1,61 @@
+.inputWrapper {
+  position: relative;
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.inputOne {
+  width: 100%;
+  padding: 16px 40px 16px 14px;
+  margin-bottom: 14px;
+  margin-top: 10px;
+  background: var(--modal-block);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-main);
+  letter-spacing: 0.5px;
+  font-size: 16px;
+  transition: border-color 0.05s;
+}
+
+.inputOne:focus {
+  border-color: var(--border-focus);
+  outline: none;
+}
+
+.inputOne:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  border-color: var(--error) !important;
+}
+
+.floatingLabel {
+  position: absolute;
+  top: -12.5px;
+  left: 0px;
+
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-regular);
+  color: var(--text-main);
+  letter-spacing: 0.5px;
+
+  pointer-events: none;
+  padding: 0 4px;
+  z-index: 1;
+}
+
+.errorLabel {
+  position: absolute;
+  top: -10px;
+  left: 0px;
+  font-size: 12px;
+  border-radius: var(--radius-md);
+  color: var(--error);
+  background-color: var(--bg-site);
+  letter-spacing: 0.7px;
+  padding: 4px 8px;
+  z-index: 1;
+}

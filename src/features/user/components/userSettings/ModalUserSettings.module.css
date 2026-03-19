@@ -1,0 +1,94 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background-color: var(--modal-block);
+  border-radius: var(--radius-lg);
+  width: 900px;
+  height: 80%;
+  margin-left: 20px;
+  color: var(--text-main);
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 350px;
+  background-color: var(--modal-bg);
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 8px;
+  border-right: 1px solid var(--modal-border);
+}
+
+.option {
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--text-main);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.option:hover {
+  background-color: var(--modal-block-hover);
+}
+
+.active {
+  background-color: rgba(255, 123, 103, 0.15);
+  color: var(--text-accent);
+}
+
+.details {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: var(--modal-bg);
+  border: 1px solid var(--modal-border);
+  border-radius: 10px;
+  width: 40px;
+  height: 40px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.close:hover {
+  background-color: var(--modal-block-hover);
+  color: var(--text-main);
+  transform: scale(1.05);
+}

@@ -1,0 +1,28 @@
+.containerBtnExit {
+  display: flex;
+  justify-content: center;
+  padding: 10px 10px;
+}
+.btnExit {
+  background-color: transparent;
+  color: var(--error);
+  font-weight: var(--fw-semibold);
+  box-shadow: var(--card-shadow);
+  border-radius: var(--radius-md);
+  letter-spacing: 0.5px;
+  border: none;
+  width: 80%;
+  padding: 12px 0px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btnExit:hover {
+  background-color: var(--error-bg-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btnExit:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
