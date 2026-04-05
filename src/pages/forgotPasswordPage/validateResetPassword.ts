@@ -2,7 +2,7 @@ export const validateResetPassword = (
   password: string,
   confirmPassword: string,
 ) => {
-  const errors = [];
+  const errors = [{}];
 
   if (!password) {
     errors.push("Пароль не может быть пустым");

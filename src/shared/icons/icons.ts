@@ -23,6 +23,9 @@ import {
   Users,
   MessagesSquare,
   Trash,
+  UserRoundPen,
+  UserLock,
+  ShieldUser,
 } from "lucide-react";
 
 export const icons = {
@@ -50,4 +53,6 @@ export const icons = {
   friends: Users,
   clearNotification: Trash,
   privateChat: MessagesSquare,
+  profile: UserRoundPen,
+  security: ShieldUser,
 };

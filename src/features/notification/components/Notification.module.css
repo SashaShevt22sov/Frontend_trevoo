@@ -1,21 +1,29 @@
 .containerNotification {
-  position: relative;
   display: flex;
   align-items: center;
-  justify-content: center;
-  width: 45px;
+  justify-content: flex-start;
+  width: 100%;
   height: 45px;
+  padding-left: 10px;
+  gap: 10px;
   border-radius: var(--radius-sm);
   cursor: pointer;
   transition: background-color 0.2s ease;
   flex-shrink: 0;
 }
+.containerNotificationCollapsed {
+  padding-left: 0px;
+  justify-content: center;
+}
 .containerNotification:hover {
   background: var(--bg-block-hover);
 }
+.containerWrapperTextAndIcon {
+  background-color: red;
+}
 .icon {
-  width: 27px;
-  height: 27px;
+  width: 25px;
+  height: 25px;
   color: var(--text-main);
   transition: transform 0.4s ease;
 }

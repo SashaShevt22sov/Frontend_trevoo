@@ -1,0 +1,6 @@
+.containerNotificationsPage {
+  box-shadow: var(--card-shadow);
+  background: var(--bg-block);
+  border-radius: var(--radius-ms);
+  flex: 1;
+}

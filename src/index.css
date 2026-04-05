@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 /*============================================================== ШРИФТЫ*/
 @font-face {
   font-family: "Inter";
@@ -39,6 +38,7 @@
   --modal-bg: #1f1a17;
   --modal-block: #2a2420;
   --modal-block-hover: #38302b;
+  --modal-block-active: #4a3f39;
   --modal-border: #453c36;
 
   --text-main: #fffff0;
@@ -49,10 +49,11 @@
   --border: #3a322d;
   --border-focus: #ffab9a;
 
-  /* #ff7b67*/
   --accent-primary: #ff7b67;
   --accent-primary-disabled: #bc6659;
   --accent-primary-hover: #ff9989;
+
+  --accent-primary-active: #ff7b6718;
 
   --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), 0 2px 4px rgba(0, 0, 0, 0.15);
 
@@ -82,7 +83,8 @@
 
   /* ===== шрифты ===== */
   --fs-2xs: 10px;
-  --fs-xs: 12px; /* подписи, secondary */
+  --fs-xss: 12px; /* подписи, secondary */
+  --fs-xs: 13px;
   --fs-sm: 14px; /* вторичный текст */
   --fs-md: 16px; /* основной текст */
   --fs-lg: 18px; /* акцент */

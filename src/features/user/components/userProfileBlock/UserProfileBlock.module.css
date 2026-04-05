@@ -1,0 +1,36 @@
+.containerUserPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* центрируем всё по горизонтали */
+  justify-content: center; /* центрируем по вертикали (лучше чем space-between) */
+  gap: 12px; /* расстояние между аватаром и именем */
+  background-color: #2c2c2f; /* заменил красный на нормальный тёмный цвет */
+  height: 100%;
+  padding: 16px 12px;
+  border-radius: 12px;
+  transition: background-color 0.2s ease;
+}
+
+/* Аватар */
+.containerAvatar {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  background-color: red;
+}
+
+/* Имя пользователя */
+.containerUsername {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* текст по центру */
+  min-width: 0;
+  text-align: center;
+  color: #fff;
+}
+
+/* Если хочешь, чтобы имя было ближе к верху, а не строго по центру всего блока */
+.containerUserPanel.topAligned {
+  justify-content: flex-start;
+}

@@ -5,7 +5,7 @@ import type {
   FriendAddRequest,
   FriendAddResponse,
   FriendInfo,
-} from "./friendsType";
+} from "./friends.types";
 
 export const friendApi = createApi({
   reducerPath: "friendApi",

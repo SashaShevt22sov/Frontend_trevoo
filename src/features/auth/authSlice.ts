@@ -9,17 +9,17 @@ import {
   resendOtp,
 } from "./authThunk";
 import type { AuthState } from "./auth.types";
-import type { BackendError } from "../../shared/types/apiError";
+import type { BackendError } from "../../shared/types/error.types";
 
 const initialState: AuthState = {
   user: null,
   accessToken: null,
-  isAuthenticated: false,
+  isAuthenticated: true,
   verificationId: null,
   loading: false,
   error: null,
   fieldErrors: null,
-  isRefreshing: false,
+  isRefreshing: true,
 };
 
 const authSlice = createSlice({

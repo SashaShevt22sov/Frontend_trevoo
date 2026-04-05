@@ -1,0 +1,10 @@
+.containerMain {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+.text {
+  color: var(--text-main);
+  font-size: 50px;
+}

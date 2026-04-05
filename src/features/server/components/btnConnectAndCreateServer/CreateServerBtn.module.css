@@ -1,0 +1,44 @@
+.containerCreateServer {
+  flex: 1;
+  height: clamp(10px, 45vw, 100px);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  background: var(--bg-block);
+  border-radius: var(--radius-ms);
+  box-shadow: var(--card-shadow);
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.4s ease,
+    box-shadow 0.15s ease,
+    background-position 0.3s ease,
+    background-size 0.3s ease;
+
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.02)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: 10% 68%;
+  background-size: 1200px 1000px;
+
+  cursor: pointer;
+}
+.containerCreateServer:hover {
+  background: var(--bg-block-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.02)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: 43% center;
+  background-size: 200px 350px;
+}
+
+.icon {
+  width: clamp(26px, 5vw, 28px);
+  height: clamp(26px, 5vw, 32px);
+  color: var(--accent-primary);
+}

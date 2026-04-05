@@ -1,5 +1,6 @@
 import { useAppSelector } from "../../../../../app/store/hooks";
-import UserName from "../../../../user/components/userName/UserName";
+import UserName from "../../../../user/components/userProfileBlock/userName/UserName";
+import FriendsFindButton from "../../friendsFindButton/FriendsFindButton";
 import styles from "./FriendsList.module.css";
 import FriendsListItem from "./friendsListItem/FriendsListItem";
 
@@ -34,6 +35,7 @@ const FriendsList = ({ friends }: FriendsListProps) => {
           })
         )}
       </div>
+      <div className={styles.containerBtnFindFriends}></div>
     </aside>
   );
 };

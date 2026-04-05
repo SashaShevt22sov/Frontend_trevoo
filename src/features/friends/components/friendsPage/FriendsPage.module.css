@@ -1,0 +1,18 @@
+.containerFriendsPage {
+  padding: 10px 0px;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  overflow: hidden;
+}
+.containerFriendsList {
+  width: 320px;
+
+  display: flex;
+  background: var(--modal-bg);
+}
+.containerFriendsWindow {
+  flex: 1;
+  display: flex;
+  background: var(--bg-block);
+}

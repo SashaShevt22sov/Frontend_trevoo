@@ -3,7 +3,7 @@ import { axiosBaseQuery } from "../../api/rtkBaseQuery";
 import type {
   PrivateChatCreateRequest,
   PrivateChatCreateResponse,
-} from "./privateChatType";
+} from "./privateChat.types";
 
 export const privateChatApi = createApi({
   reducerPath: "privateApi",

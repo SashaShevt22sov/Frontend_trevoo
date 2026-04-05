@@ -1,0 +1,33 @@
+.containerFriendsListPage {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+}
+.titleFriendsListPage {
+  border-bottom: 1px solid var(--border);
+
+  padding: 5px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  height: 48px;
+
+  font-size: var(--fs-md);
+  color: var(--text-main);
+  font-weight: var(--fw-medium);
+}
+.containerItem {
+  padding: 10px;
+
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  overflow-y: auto;
+}

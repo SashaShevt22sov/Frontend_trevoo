@@ -1,0 +1,45 @@
+.containerConnectServer {
+  width: clamp(210px, 60vw, 420px);
+  height: clamp(10px, 45vw, 100px);
+
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  background: var(--bg-block);
+  border-radius: var(--radius-ms);
+  box-shadow: var(--card-shadow);
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.4s ease,
+    box-shadow 0.15s ease,
+    background-position 0.3s ease,
+    background-size 0.3s ease;
+
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.01)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>');
+  background-repeat: no-repeat;
+  background-position: 30% 75%;
+  background-size: 1200px 1000px;
+
+  cursor: pointer;
+}
+
+.containerConnectServer:hover {
+  background: var(--bg-block-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.01)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>');
+  background-repeat: no-repeat;
+  background-position: 43% center;
+  background-size: 270px 350px;
+}
+
+.icon {
+  width: clamp(26px, 5vw, 32px);
+  height: clamp(26px, 5vw, 32px);
+  color: var(--accent-primary);
+}

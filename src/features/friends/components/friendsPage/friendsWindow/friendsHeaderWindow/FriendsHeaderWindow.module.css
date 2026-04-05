@@ -1,0 +1,71 @@
+.containerFriendsHeaderWindow {
+  height: 100%;
+  padding: 5px 20px;
+
+  border-bottom: 1px solid var(--border);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+/*  ---------------------------------------------- кнопки ожидает,в сети  */
+.containerBtnActions {
+  display: flex;
+  gap: 10px;
+}
+.containerBtnActions button {
+  padding: 6px 11px;
+  border-radius: 7px;
+
+  letter-spacing: 0.3px;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  font-weight: var(--fw-medium);
+
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s,
+    color 0.2s ease;
+}
+.containerBtnActions button:hover {
+  background-color: var(--modal-block-hover);
+  color: var(--accent-primary-hover);
+}
+.containerBtnActions button.active {
+  background-color: var(--modal-block-active);
+  color: var(--accent-primary-hover);
+}
+/*  ---------------------------------------------- кнопка добавить в друзья  */
+.containerBtnAddFriends {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.containerBtnAddFriends button {
+  padding: 8px 11px;
+  border-radius: 10px;
+
+  letter-spacing: 0.3px;
+  font-size: var(--fs-md);
+  color: var(--text-on-accent);
+  font-weight: var(--fw-medium);
+  background-color: var(--accent-primary);
+
+  border: none;
+
+  cursor: pointer;
+
+  transition: background-color 0.2s;
+}
+.containerBtnAddFriends button:hover {
+  background-color: var(--accent-primary-disabled);
+}
+
+.containerBtnAddFriends button.activeAdd {
+  background-color: var(--accent-primary-active);
+  color: var(--accent-primary);
+}

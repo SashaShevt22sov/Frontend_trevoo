@@ -2,20 +2,20 @@ import { configureStore } from "@reduxjs/toolkit";
 
 import authReducer from "../../features/auth/authSlice";
 import InfoPanelReducer from "./../../shared/ui/infoPanels/slice/InfoPanelSlice";
-import chatLayoutReducer from "./../../features/server/serverSlice/chatLayoutSlice";
 import UserStatus from "../../features/user/components/userStatus/userStatusSlice";
 import privateChatReducer from "./../../features/privateChat/privateChatSlice";
+import modalSliceReducer from "../globalSlice/ModalSlice";
 
-import { serverApi } from "../../features/server/api/serverApi";
+import { serverApi } from "../../features/server/serverApi";
 import { friendApi } from "../../features/friends/friendsApi";
 import { notificationApi } from "../../features/notification/notificationApi";
 import { privateChatApi } from "../../features/privateChat/privateChatApi";
 
 export const store = configureStore({
   reducer: {
-    auth: authReducer,
+    auth: authReducer, // ------------- > Авторизация вся
+    modalSlice: modalSliceReducer, // ------------- > Модалки
     infoPanel: InfoPanelReducer,
-    chatLayout: chatLayoutReducer,
     userStatus: UserStatus,
     privateChat: privateChatReducer,
 

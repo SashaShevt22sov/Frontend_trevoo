@@ -8,9 +8,10 @@
   color: var(--error);
   font-weight: var(--fw-semibold);
   box-shadow: var(--card-shadow);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--error);
   letter-spacing: 0.5px;
-  border: none;
+
   width: 80%;
   padding: 12px 0px;
   cursor: pointer;

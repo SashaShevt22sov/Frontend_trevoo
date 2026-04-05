@@ -1,0 +1,12 @@
+.containerFriendsWindow {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.containerFriendsWindowHeader {
+  height: 48px;
+}
+.containerFriendsWindowContainer {
+  display: flex;
+  flex: 1;
+}

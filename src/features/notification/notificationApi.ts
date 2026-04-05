@@ -1,8 +1,8 @@
 import { axiosBaseQuery } from "../../api/rtkBaseQuery";
 import { createApi } from "@reduxjs/toolkit/query/react";
-import type { NotificationAllResponse } from "./notification.type";
+import type { NotificationAllResponse } from "./notification.types";
 import { getWebSocketClient } from "../../webSocket/Socket";
-import type { NotificationWebSoketResponse } from "./notification.type";
+import type { NotificationWebSoketResponse } from "./notification.types";
 
 export const notificationApi = createApi({
   reducerPath: "notificationApi",

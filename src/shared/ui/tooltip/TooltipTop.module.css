@@ -1,7 +1,6 @@
 .containerTooltip {
   position: relative;
   display: inline-flex;
-  width: 100%;
   cursor: pointer;
 }
 
@@ -47,8 +46,13 @@
   color: var(--success);
 }
 .left {
-  left: -200%;
-  top: 0%;
+  left: auto;
+  right: -30%;
+  top: 15%;
+  bottom: auto;
+
+  transform: translateX(-8px) translateY(-50%) scale(0.95);
+  transform-origin: right center; /* важно! */
 }
 .right {
   left: 200%;

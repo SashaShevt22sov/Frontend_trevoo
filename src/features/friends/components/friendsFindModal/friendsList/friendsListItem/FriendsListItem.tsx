@@ -1,4 +1,4 @@
-import UserName from "../../../../../user/components/userName/UserName";
+import UserName from "../../../../../user/components/userProfileBlock/userName/UserName";
 import UserStatus from "../../../../../user/components/userStatus/UserStatus";
 import styles from "./FriendsListItem.module.css";
 interface FriendsListItemProps {

@@ -22,9 +22,8 @@ import { showFlashMessage } from "../../shared/ui/infoPanels/slice/InfoPanelSlic
 import WarningPanel from "../../shared/ui/infoPanels/warning/WarningPanel";
 import ErrorPanel from "../../shared/ui/infoPanels/error/ErrorPanel";
 import ModalTitle from "../../shared/ui/modalTitle/ModalTitle";
-import LoadingOverlay from "../../shared/ui/loading/LoadingOverlay";
+
 import SuccessPanel from "../../shared/ui/infoPanels/success/SuccessPanel";
-import { BackendError } from "../../shared/types/apiError";
 
 // Константы
 const OTP_LENGTH = 6;

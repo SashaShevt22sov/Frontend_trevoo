@@ -1,61 +1,32 @@
 import styles from "./Notification.module.css";
 
 import { icons } from "../../../shared/icons/icons";
-import PopoverNotification from "./PopoverNotification/PopoverNotification";
-import { useEffect, useRef, useState } from "react";
-import { useAppSelector } from "../../../app/store/hooks";
+
 import { useGetAllNoReadNotificationsQuery } from "../notificationApi";
+import { useLocation, useNavigate } from "react-router-dom";
 
-const delayEnter = 150;
-const delayLeave = 300;
+interface NotificationProps {
+  collapsed: boolean;
+}
 
-const Notification = () => {
+const Notification = ({ collapsed }: NotificationProps) => {
   const NotificationIcon = icons.notification;
 
-  const [isOpenPopover, setIsOpenPopover] = useState<boolean>(false);
-  const openTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const closeTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  const handleClick = () => {
+    if (location.pathname === "/notifications") return;
+    navigate("/notifications");
+  };
 
   const { data: listNotification = [] } = useGetAllNoReadNotificationsQuery();
   console.log("Массив уведомлений ", listNotification);
 
-  const openPopover = () => {
-    if (closeTimeoutRef.current) {
-      clearTimeout(closeTimeoutRef.current);
-    }
-
-    openTimeoutRef.current = setTimeout(() => {
-      setIsOpenPopover(true);
-    }, delayEnter);
-  };
-
-  const closePopover = () => {
-    if (openTimeoutRef.current) {
-      clearTimeout(openTimeoutRef.current);
-    }
-
-    closeTimeoutRef.current = setTimeout(() => {
-      setIsOpenPopover(false);
-    }, delayLeave);
-  };
-
-  const mouseEnter = () => {
-    openPopover();
-  };
-  const mouseLeave = () => {
-    closePopover();
-  };
-  useEffect(() => {
-    return () => {
-      if (openTimeoutRef.current) clearTimeout(openTimeoutRef.current);
-      if (closeTimeoutRef.current) clearTimeout(closeTimeoutRef.current);
-    };
-  }, []);
   return (
     <div
-      className={styles.containerNotification}
-      onMouseEnter={mouseEnter}
-      onMouseLeave={mouseLeave}
+      className={`${styles.containerNotification} ${collapsed ? styles.containerNotificationCollapsed : ""}`}
+      onClick={handleClick}
     >
       {listNotification?.length > 0 && (
         <span className={styles.lengthNotification}>
@@ -64,7 +35,10 @@ const Notification = () => {
       )}
 
       <NotificationIcon className={styles.icon} />
-      {isOpenPopover && <PopoverNotification />}
+
+      {!collapsed && (
+        <span className={styles.textNotifications}>Уведомления</span>
+      )}
     </div>
   );
 };

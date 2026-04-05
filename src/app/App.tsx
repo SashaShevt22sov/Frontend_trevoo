@@ -20,7 +20,10 @@ import { useAppDispatch, useAppSelector } from "./store/hooks";
 import { refreshAuth } from "../features/auth/authThunk";
 import { useEffect } from "react";
 import LoadingOverlay from "../shared/ui/loading/LoadingOverlay";
-import ServerPanel from "../features/server/components/serverPanel/ServerPanel";
+import PublicPage from "../pages/publicPage/PublicPage";
+import SettingsPage from "../features/settings/components/modalSettings/settingsPage/SettingsPage";
+import NotificationsPage from "../features/notification/components/notificationsPage/NotificationsPage";
+import FriendsPage from "../features/friends/components/friendsPage/FriendsPage";
 
 function App() {
   const dispatch = useAppDispatch();
@@ -38,9 +41,10 @@ function App() {
 
   return (
     <Routes>
-      <Route path="/" element={<Navigate to="/auth/login" />} />
+      <Route path="/" element={<PublicPage />} />
 
       <Route element={<PublicRoute />}>
+        <Route path="/" element={<PublicPage />} />
         <Route path="/auth" element={<AuthLayout />}>
           <Route path="login" element={<LoginPage />} />
           <Route path="register" element={<RegisterPage />} />
@@ -52,10 +56,10 @@ function App() {
       <Route element={<PrivateRoute />}>
         <Route element={<PrivateLayout />}>
           <Route path="/chat" element={<MainPanel />} />
-          <Route
-            path="/servers/:serverInviteCode"
-            element={<ServerPanel />}
-          ></Route>
+          <Route path="/friends" element={<FriendsPage />} />
+          <Route path="/notifications" element={<NotificationsPage />} />
+          <Route path="/settings/*" element={<SettingsPage />} />
+          <Route path="/servers/:serverInviteCode"></Route>
         </Route>
       </Route>
     </Routes>

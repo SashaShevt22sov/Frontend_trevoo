@@ -1,0 +1,14 @@
+.containerHeader {
+  display: flex;
+  justify-content: center;
+
+  height: 80px;
+}
+.containerLogo {
+  width: 100px;
+  height: 100px;
+}
+.logo {
+  width: 100px;
+  height: 100px;
+}

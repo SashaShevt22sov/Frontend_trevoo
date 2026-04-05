@@ -1,0 +1,33 @@
+.containerSettings {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  gap: 10px;
+  height: 45px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  padding-left: 10px;
+}
+.containerSettingsCollapsed {
+  justify-content: center;
+  padding-left: 0px;
+}
+.containerSettings:hover {
+  background: var(--bg-block-hover);
+}
+
+.icon {
+  width: 25px;
+  height: 25px;
+  color: var(--text-main);
+  transition: transform 0.4s ease;
+}
+
+.containerSettings:hover .icon {
+  transform: rotate(90deg);
+  color: var(--accent-primary-hover);
+}
+.settingsText {
+}

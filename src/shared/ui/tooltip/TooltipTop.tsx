@@ -4,7 +4,7 @@ import { ReactNode } from "react";
 interface TooltipTopProps {
   children: ReactNode;
   text: string;
-  done?: boolean;
+  done?: boolean; // ------------------------- > когнда скопировано цвет меняет
   position?: "right" | "top" | "left";
 }
 
@@ -18,10 +18,11 @@ const TooltipTop = ({
     <div className={styles.containerTooltip}>
       {children}
       <span
-        className={`${styles.tooltip} 
-        ${done ? styles.done : ""}
-        ${position === "right" ? styles.right : ""}
-        ${position === "left" ? styles.left : ""}`}
+        className={`
+          ${styles.tooltip}
+          ${done ? styles.done : ""}
+          ${styles[position]}
+        `}
       >
         {text}
       </span>

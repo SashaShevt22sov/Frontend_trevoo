@@ -1,0 +1,93 @@
+.containerUserName {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+  max-width: 100%;
+
+  cursor: pointer;
+}
+
+.userName {
+  padding: 4px 8px;
+
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--text-main, #e1e9f0);
+  border-radius: var(--radius-md, 8px);
+  letter-spacing: 0.5px;
+
+  display: block;
+  max-width: 100%;
+
+  transition: all 0.2s ease;
+}
+
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wrap {
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: break-word;
+
+  max-height: none;
+
+  width: 100%;
+
+  overflow: visible;
+  text-overflow: clip;
+}
+/* --------------------------------   размер шрифта username */
+.xs {
+  font-size: var(--fs-xs);
+}
+
+.sm {
+  font-size: var(--fs-sm);
+}
+
+.md {
+  font-size: var(--fs-md);
+}
+/* --------------------------------   иконка скопировать username */
+.containerIconCopy {
+  width: 17px;
+  height: 17px;
+
+  color: var(--text-secondary);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: color 0.3s ease;
+}
+.iconCopy {
+  width: 100%;
+  height: 100%;
+}
+
+.iconCopy:hover {
+  color: var(--text-main);
+}
+.iconCopy:active {
+  color: var(--accent-primary-hover);
+}
+
+@media (max-width: 768px) {
+  .userName {
+    padding: 3px 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .userName {
+    padding: 2px 4px;
+  }
+}

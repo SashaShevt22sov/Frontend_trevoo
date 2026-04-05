@@ -3,7 +3,7 @@ import { Outlet, useMatch } from "react-router-dom";
 import styles from "../app.module.css";
 import LeftPanel from "../../widgets/leftPanel/LeftPanel";
 import RightPanel from "../../widgets/rightPanel/RightPanel";
-import BottomPanel from "../../widgets/bottomPanel/BottomPanel";
+
 import SuccessPanel from "../../shared/ui/infoPanels/success/SuccessPanel";
 
 import { useAppDispatch, useAppSelector } from "../store/hooks";
@@ -13,6 +13,9 @@ import { connectWebSocket, disconnectWebSocket } from "../../webSocket/Socket";
 import { subscribeOnlineStatus } from "../../webSocket/wsUserStatus/WsUserStatus";
 import { Portal } from "../../features/Portal/Portal";
 import PrivateChatModal from "../../features/privateChat/components/privateChatModal/PrivateChatModal";
+import ModalCreateServer from "../../features/server/components/modalConnectAndCreateServer/ModalCreateServer";
+import ModalConnectServer from "../../features/server/components/modalConnectAndCreateServer/ModalConnectServer";
+import ModalSettings from "../../features/settings/components/modalSettings/ModalSettings";
 
 const PrivateLayout = () => {
   const token = useAppSelector((state) => state.auth.accessToken);
@@ -44,19 +47,21 @@ const PrivateLayout = () => {
           onClose={() => dispatch(hideFlashMessage())}
         />
       )}
+
       <div className={styles.containerApp}>
+        {!isServerPage && (
+          <div className={styles.containerLeftPanel}>
+            <LeftPanel />
+          </div>
+        )}
         <div className={styles.containerMainPanel}>
           <Outlet />
         </div>
-
-        {!isServerPage && <LeftPanel />}
-        {!isServerPage && <BottomPanel />}
-
-        {activeChat && (
-          <Portal>
-            <PrivateChatModal />
-          </Portal>
-        )}
+        <div className={styles.containerRightPanel}>
+          <RightPanel />
+        </div>
+        <ModalCreateServer />
+        <ModalConnectServer />
       </div>
     </>
   );

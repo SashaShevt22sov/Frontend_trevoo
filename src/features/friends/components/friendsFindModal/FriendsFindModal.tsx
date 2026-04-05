@@ -13,7 +13,7 @@ import {
   useRequestAddFriendMutation,
 } from "../../friendsApi";
 
-import type { FriendInfo } from "../../friendsType";
+import type { FriendInfo } from "../../friends.types";
 
 import { useAppDispatch, useAppSelector } from "../../../../app/store/hooks";
 import {
@@ -25,7 +25,6 @@ import SuccessPanel from "../../../../shared/ui/infoPanels/success/SuccessPanel"
 
 import FriendsList from "./friendsList/FriendsList";
 import FriendsRequest from "./friendsRequest/FriendsRequest";
-import { BackendError } from "../../../../shared/types/apiError";
 
 interface Props {
   onClose?: () => void;

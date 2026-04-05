@@ -2,7 +2,7 @@ import { createAsyncThunk } from "@reduxjs/toolkit";
 
 import { authApi } from "./authApi";
 
-import type { BackendError } from "../../shared/types/apiError";
+import type { BackendError } from "../../shared/types/error.types";
 import type { AxiosError } from "axios";
 
 import type {

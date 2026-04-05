@@ -1,0 +1,4 @@
+.containerFriendsListItem {
+  background-color: transparent;
+  border-radius: var(--radius-sm);
+}
